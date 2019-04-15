@@ -15,7 +15,7 @@ calculateFDR(psmfile="all_psm.txt",
              xmx=4)
 ```
 
-PSM level FDR estimation
+Peptide level FDR estimation
 
 ```r
 library(PGA)
