@@ -25,6 +25,8 @@ calculateFDR(psmfile="all_psm.txt",
              xmx=4)
 ```
 
+Set parameter **protein_inference** as TRUE to perform protein inference.
+
 #### Peptide level FDR estimation
 ```r
 library(PGA)
