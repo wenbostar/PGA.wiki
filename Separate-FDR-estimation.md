@@ -1,5 +1,7 @@
 ## Separate FDR estimation
 
+The algorithm we used to calculate separate FDR was described in the [PGA paper](https://bmcbioinformatics.biomedcentral.com/articles/10.1186/s12859-016-1133-3).
+
 ### Input PSM file
 The input PSM file must be in TSV format and the following columns are required:
 * index: Spectrum ID
