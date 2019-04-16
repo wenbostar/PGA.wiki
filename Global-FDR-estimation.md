@@ -21,10 +21,11 @@ calculateFDR(psmfile="all_psm.txt",
              better_score_lower=TRUE,
              remap=FALSE,
              out_dir="./",
-             protein_inference=FALSE, # set this parameter as TRUE to perform protein inference
+             protein_inference=FALSE,
              xmx=4)
 ```
 
+Set parameter **protein_inference** as TRUE to perform protein inference.
 
 #### Peptide level FDR estimation
 
@@ -38,6 +39,6 @@ calculateFDR(psmfile="all_psm.txt",
              better_score_lower=TRUE,
              remap=FALSE,
              out_dir="./",
-             protein_inference=FALSE, # set this parameter as TRUE to perform protein inference
+             protein_inference=FALSE,
              xmx=4)
 ```
