@@ -1,0 +1,1 @@
+# Build protein database for fusion events
