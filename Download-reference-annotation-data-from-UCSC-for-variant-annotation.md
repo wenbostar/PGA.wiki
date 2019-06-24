@@ -1,4 +1,4 @@
-Download RefSeq annotation data from UCSC
+Download RefSeq annotation data from UCSC: https://genome.ucsc.edu/cgi-bin/hgTables
 
 ### Download protein sequence:
 Step 1:
