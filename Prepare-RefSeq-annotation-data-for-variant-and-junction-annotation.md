@@ -29,7 +29,7 @@ library(PGA)
 annotation_path <- "~/Downloads/hg38_RefSeq/" 
 pepfasta <- "~/Downloads/hg38_refGenePro.fa"
 CDSfasta <- "~/Downloads/hg38_refGeneCDS.fa"
-PrepareAnnotationRefseq2(genome='hg19', CDSfasta, pepfasta, annotation_path,
+PrepareAnnotationRefseq2(genome='hg38', CDSfasta, pepfasta, annotation_path,
                          dbsnp=NULL, splice_matrix=TRUE, COSMIC=FALSE)
 
 ```
